@@ -1,0 +1,12 @@
+# Upstream proxy list for RustCodeOS ip-rotator (proxy_pool mode)
+# Add one proxy URL per line. Supported schemes:
+#   http://host:port
+#   http://user:pass@host:port
+#   socks5://host:port
+#   socks5://user:pass@host:port
+#
+# Example:
+# http://198.51.100.10:8080
+# socks5://198.51.100.11:1080
+#
+# When this list is empty, the local proxy forwards traffic directly (direct fallback).

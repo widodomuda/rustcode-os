@@ -1,0 +1,7 @@
+[package]
+name = "ip-rotator"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+os-common = { path = "../os-common" }
