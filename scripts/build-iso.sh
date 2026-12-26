@@ -26,17 +26,17 @@ terminal_input console serial
 terminal_output console serial
 
 menuentry "RustCodeOS 0.1.0 (Live — OpenCode + Modular IP Rotator)" {
-    linux /boot/vmlinuz console=ttyS0,115200 console=tty0 rdinit=/init quiet
+    linux /boot/vmlinuz console=tty0 console=ttyS0,115200 rdinit=/init quiet
     initrd /boot/initramfs.cpio.gz
 }
 
 menuentry "RustCodeOS 0.1.0 (Fresh Factory Reset — Wipe & Reinstall)" {
-    linux /boot/vmlinuz console=ttyS0,115200 console=tty0 rdinit=/init rustos.fresh=1
+    linux /boot/vmlinuz console=tty0 console=ttyS0,115200 rdinit=/init rustos.fresh=1
     initrd /boot/initramfs.cpio.gz
 }
 
 menuentry "RustCodeOS 0.1.0 (Verbose Kernel Debug Boot)" {
-    linux /boot/vmlinuz console=ttyS0,115200 console=tty0 rdinit=/init
+    linux /boot/vmlinuz console=tty0 console=ttyS0,115200 rdinit=/init
     initrd /boot/initramfs.cpio.gz
 }
 EOF

@@ -305,12 +305,12 @@ set timeout=3
 set default=0
 
 menuentry \"RustCodeOS (OpenCode + IP Rotator)\" {
-    linux /vmlinuz console=ttyS0 console=tty0 root=LABEL=RUSTCODE_ROOT rw quiet
+    linux /vmlinuz console=tty0 console=ttyS0,115200 root=LABEL=RUSTCODE_ROOT rw quiet
     initrd /initramfs.cpio.gz
 }
 
 menuentry \"RustCodeOS (Fresh Factory Reset from Scratch)\" {
-    linux /vmlinuz console=ttyS0 console=tty0 root=LABEL=RUSTCODE_ROOT rw rustos.fresh=1
+    linux /vmlinuz console=tty0 console=ttyS0,115200 root=LABEL=RUSTCODE_ROOT rw rustos.fresh=1
     initrd /initramfs.cpio.gz
 }
 ";
